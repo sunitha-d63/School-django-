@@ -1,0 +1,202 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Marks Entry - School Management System{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h2><i class="fas fa-chart-bar me-2"></i>Marks Entry</h2>
+    <p class="lead">Enter and manage student marks</p>
+</div>
+
+<div class="row">
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header">
+                <h5>Marks Entry Form</h5>
+            </div>
+            <div class="card-body">
+                <form>
+                    <div class="mb-3">
+                        <label for="examType" class="form-label">Exam Type</label>
+                        <select class="form-select" id="examType">
+                            <option selected>Select Exam Type</option>
+                            <option value="midterm">Mid-Term Exam</option>
+                            <option value="final">Final Exam</option>
+                            <option value="quiz">Quiz</option>
+                            <option value="assignment">Assignment</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="classSelect" class="form-label">Class</label>
+                        <select class="form-select" id="classSelect">
+                            <option selected>Select Class</option>
+                            <option value="1">10-A</option>
+                            <option value="2">10-B</option>
+                            <option value="3">11-A</option>
+                            <option value="4">11-B</option>
+                            <option value="5">12-A</option>
+                            <option value="6">12-B</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="subjectSelect" class="form-label">Subject</label>
+                        <select class="form-select" id="subjectSelect">
+                            <option selected>Select Subject</option>
+                            <option value="1">Physics</option>
+                            <option value="2">Chemistry</option>
+                            <option value="3">Mathematics</option>
+                            <option value="4">English</option>
+                            <option value="5">Computer Science</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="maxMarks" class="form-label">Maximum Marks</label>
+                        <input type="number" class="form-control" id="maxMarks" value="100">
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Proceed to Marks Entry</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="card mt-4">
+            <div class="card-header">
+                <h5>Recent Marks Entry</h5>
+            </div>
+            <div class="card-body">
+                <div class="list-group">
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <div class="d-flex w-100 justify-content-between">
+                            <h6 class="mb-1">Physics - Mid-Term</h6>
+                            <small>2 days ago</small>
+                        </div>
+                        <p class="mb-1">Class 10-A</p>
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <div class="d-flex w-100 justify-content-between">
+                            <h6 class="mb-1">Mathematics - Quiz</h6>
+                            <small>4 days ago</small>
+                        </div>
+                        <p class="mb-1">Class 11-B</p>
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <div class="d-flex w-100 justify-content-between">
+                            <h6 class="mb-1">Chemistry - Assignment</h6>
+                            <small>1 week ago</small>
+                        </div>
+                        <p class="mb-1">Class 12-A</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">Physics - Mid-Term Exam (Class 10-A)</h5>
+                <div>
+                    <button class="btn btn-sm btn-outline-primary me-1"><i class="fas fa-save"></i> Save</button>
+                    <button class="btn btn-sm btn-outline-secondary"><i class="fas fa-print"></i> Print</button>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-hover">
+                        <thead>
+                            <tr>
+                                <th>Roll No</th>
+                                <th>Student Name</th>
+                                <th>Marks Obtained</th>
+                                <th>Percentage</th>
+                                <th>Grade</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>101</td>
+                                <td>John Smith</td>
+                                <td><input type="number" class="form-control form-control-sm" value="85"></td>
+                                <td>85%</td>
+                                <td>A</td>
+                            </tr>
+                            <tr>
+                                <td>102</td>
+                                <td>Emma Johnson</td>
+                                <td><input type="number" class="form-control form-control-sm" value="92"></td>
+                                <td>92%</td>
+                                <td>A+</td>
+                            </tr>
+                            <tr>
+                                <td>103</td>
+                                <td>Michael Brown</td>
+                                <td><input type="number" class="form-control form-control-sm" value="78"></td>
+                                <td>78%</td>
+                                <td>B+</td>
+                            </tr>
+                            <tr>
+                                <td>104</td>
+                                <td>Sarah Williams</td>
+                                <td><input type="number" class="form-control form-control-sm" value="65"></td>
+                                <td>65%</td>
+                                <td>B</td>
+                            </tr>
+                            <tr>
+                                <td>105</td>
+                                <td>David Miller</td>
+                                <td><input type="number" class="form-control form-control-sm" value="88"></td>
+                                <td>88%</td>
+                                <td>A</td>
+                            </tr>
+                            <tr>
+                                <td>106</td>
+                                <td>Jennifer Davis</td>
+                                <td><input type="number" class="form-control form-control-sm" value="72"></td>
+                                <td>72%</td>
+                                <td>B</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="mt-4">
+                    <h6>Performance Summary</h6>
+                    <div class="row">
+                        <div class="col-md-3">
+                            <div class="card bg-light">
+                                <div class="card-body text-center py-2">
+                                    <div class="h5 mb-0">85.5%</div>
+                                    <small class="text-muted">Class Average</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card bg-light">
+                                <div class="card-body text-center py-2">
+                                    <div class="h5 mb-0">92</div>
+                                    <small class="text-muted">Highest Marks</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card bg-light">
+                                <div class="card-body text-center py-2">
+                                    <div class="h5 mb-0">65</div>
+                                    <small class="text-muted">Lowest Marks</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card bg-light">
+                                <div class="card-body text-center py-2">
+                                    <div class="h5 mb-0">83.3%</div>
+                                    <small class="text-muted">Pass Percentage</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

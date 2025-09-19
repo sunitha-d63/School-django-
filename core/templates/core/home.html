@@ -1,0 +1,136 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Dashboard - School Management System{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h2><i class="fas fa-tachometer-alt me-2"></i>Dashboard</h2>
+    <p class="lead">Welcome back, {{ user.username }}! Here's an overview of the school.</p>
+</div>
+
+<div class="row">
+    <div class="col-md-3">
+        <div class="dashboard-stat stat-students">
+            <i class="fas fa-user-graduate"></i>
+            <div class="number">1,248</div>
+            <div class="label">Students</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="dashboard-stat stat-teachers">
+            <i class="fas fa-chalkboard-teacher"></i>
+            <div class="number">64</div>
+            <div class="label">Teachers</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="dashboard-stat stat-courses">
+            <i class="fas fa-book"></i>
+            <div class="number">42</div>
+            <div class="label">Courses</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="dashboard-stat stat-attendance">
+            <i class="fas fa-calendar-check"></i>
+            <div class="number">94%</div>
+            <div class="label">Today's Attendance</div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <span>Recent Announcements</span>
+                <a href="#" class="btn btn-sm btn-primary">View All</a>
+            </div>
+            <div class="card-body">
+                <div class="list-group">
+                    <div class="list-group-item">
+                        <div class="d-flex w-100 justify-content-between">
+                            <h5 class="mb-1">Annual Sports Day</h5>
+                            <small class="text-muted">2 days ago</small>
+                        </div>
+                        <p class="mb-1">The annual sports day will be held on November 15th. All students are encouraged to participate.</p>
+                    </div>
+                    <div class="list-group-item">
+                        <div class="d-flex w-100 justify-content-between">
+                            <h5 class="mb-1">Parent-Teacher Meeting</h5>
+                            <small class="text-muted">5 days ago</small>
+                        </div>
+                        <p class="mb-1">The next parent-teacher meeting is scheduled for October 25th. Please confirm your attendance.</p>
+                    </div>
+                    <div class="list-group-item">
+                        <div class="d-flex w-100 justify-content-between">
+                            <h5 class="mb-1">Mid-Term Exams</h5>
+                            <small class="text-muted">1 week ago</small>
+                        </div>
+                        <p class="mb-1">Mid-term exams will begin from next Monday. The schedule has been posted on the notice board.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header">
+                Upcoming Events
+            </div>
+            <div class="card-body">
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <div>
+                            <div class="fw-bold">Science Fair</div>
+                            <div class="text-muted">Oct 20, 2023</div>
+                        </div>
+                        <span class="badge bg-primary rounded-pill">3 days</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <div>
+                            <div class="fw-bold">Math Olympiad</div>
+                            <div class="text-muted">Oct 25, 2023</div>
+                        </div>
+                        <span class="badge bg-primary rounded-pill">1 week</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <div>
+                            <div class="fw-bold">Art Exhibition</div>
+                            <div class="text-muted">Nov 5, 2023</div>
+                        </div>
+                        <span class="badge bg-primary rounded-pill">2 weeks</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <div>
+                            <div class="fw-bold">Annual Day</div>
+                            <div class="text-muted">Dec 15, 2023</div>
+                        </div>
+                        <span class="badge bg-primary rounded-pill">2 months</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                Quick Actions
+            </div>
+            <div class="card-body">
+                <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+                    <a href="{% url 'attendance_entry' %}" class="btn btn-primary me-md-2"><i class="fas fa-calendar-check me-1"></i> Take Attendance</a>
+                    <a href="{% url 'marks_entry' %}" class="btn btn-primary me-md-2"><i class="fas fa-chart-bar me-1"></i> Enter Marks</a>
+                    <a href="{% url 'student_list' %}" class="btn btn-outline-primary me-md-2"><i class="fas fa-user-graduate me-1"></i> View Students</a>
+                    <a href="{% url 'teacher_list' %}" class="btn btn-outline-primary me-md-2"><i class="fas fa-chalkboard-teacher me-1"></i> View Teachers</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

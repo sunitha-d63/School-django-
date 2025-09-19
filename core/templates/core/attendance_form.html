@@ -1,0 +1,166 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Attendance - School Management System{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h2><i class="fas fa-calendar-check me-2"></i>Attendance</h2>
+    <p class="lead">Record and manage student attendance</p>
+</div>
+
+<div class="row">
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header">
+                <h5>Take Attendance</h5>
+            </div>
+            <div class="card-body">
+                <form>
+                    <div class="mb-3">
+                        <label for="classSelect" class="form-label">Class</label>
+                        <select class="form-select" id="classSelect">
+                            <option selected>Select Class</option>
+                            <option value="1">10-A</option>
+                            <option value="2">10-B</option>
+                            <option value="3">11-A</option>
+                            <option value="4">11-B</option>
+                            <option value="5">12-A</option>
+                            <option value="6">12-B</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="dateInput" class="form-label">Date</label>
+                        <input type="date" class="form-control" id="dateInput">
+                    </div>
+                    <div class="mb-3">
+                        <label for="periodSelect" class="form-label">Period</label>
+                        <select class="form-select" id="periodSelect">
+                            <option selected>Select Period</option>
+                            <option value="1">1st Period</option>
+                            <option value="2">2nd Period</option>
+                            <option value="3">3rd Period</option>
+                            <option value="4">4th Period</option>
+                            <option value="5">5th Period</option>
+                            <option value="6">6th Period</option>
+                            <option value="7">7th Period</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Take Attendance</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="card mt-4">
+            <div class="card-header">
+                <h5>Today's Summary</h5>
+            </div>
+            <div class="card-body">
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Total Students:</span>
+                    <strong>42</strong>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Present:</span>
+                    <strong class="attendance-present">38</strong>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Absent:</span>
+                    <strong class="attendance-absent">4</strong>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Attendance %:</span>
+                    <strong>90.5%</strong>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">Class 10-A Attendance (October 15, 2023)</h5>
+                <div>
+                    <button class="btn btn-sm btn-outline-primary me-1"><i class="fas fa-save"></i> Save</button>
+                    <button class="btn btn-sm btn-outline-secondary"><i class="fas fa-print"></i> Print</button>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-hover">
+                        <thead>
+                            <tr>
+                                <th>Roll No</th>
+                                <th>Student Name</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>101</td>
+                                <td>John Smith</td>
+                                <td class="attendance-present">Present</td>
+                                <td>
+                                    <div class="form-check form-switch">
+                                        <input class="form-check-input attendance-checkbox" type="checkbox" checked>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>102</td>
+                                <td>Emma Johnson</td>
+                                <td class="attendance-present">Present</td>
+                                <td>
+                                    <div class="form-check form-switch">
+                                        <input class="form-check-input attendance-checkbox" type="checkbox" checked>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>103</td>
+                                <td>Michael Brown</td>
+                                <td class="attendance-absent">Absent</td>
+                                <td>
+                                    <div class="form-check form-switch">
+                                        <input class="form-check-input attendance-checkbox" type="checkbox">
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>104</td>
+                                <td>Sarah Williams</td>
+                                <td class="attendance-present">Present</td>
+                                <td>
+                                    <div class="form-check form-switch">
+                                        <input class="form-check-input attendance-checkbox" type="checkbox" checked>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>105</td>
+                                <td>David Miller</td>
+                                <td class="attendance-present">Present</td>
+                                <td>
+                                    <div class="form-check form-switch">
+                                        <input class="form-check-input attendance-checkbox" type="checkbox" checked>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>106</td>
+                                <td>Jennifer Davis</td>
+                                <td class="attendance-absent">Absent</td>
+                                <td>
+                                    <div class="form-check form-switch">
+                                        <input class="form-check-input attendance-checkbox" type="checkbox">
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

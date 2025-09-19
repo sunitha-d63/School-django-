@@ -1,0 +1,116 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Courses - School Management System{% endblock %}
+
+{% block content %}
+<div class="page-header d-flex justify-content-between align-items-center">
+    <h2><i class="fas fa-book me-2"></i>Courses</h2>
+    <button class="btn btn-primary"><i class="fas fa-plus me-1"></i> Add New Course</button>
+</div>
+
+<div class="row">
+    <div class="col-md-4 mb-4">
+        <div class="card">
+            <div class="card-body text-center">
+                <i class="fas fa-atom fa-3x text-primary mb-3"></i>
+                <h5>Physics</h5>
+                <p class="text-muted">Science Department</p>
+                <p>Course Code: PHY101</p>
+                <p>Credits: 4</p>
+                <div class="d-grid gap-2">
+                    <button class="btn btn-outline-primary">View Details</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4 mb-4">
+        <div class="card">
+            <div class="card-body text-center">
+                <i class="fas fa-calculator fa-3x text-primary mb-3"></i>
+                <h5>Mathematics</h5>
+                <p class="text-muted">Science Department</p>
+                <p>Course Code: MATH101</p>
+                <p>Credits: 4</p>
+                <div class="d-grid gap-2">
+                    <button class="btn btn-outline-primary">View Details</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4 mb-4">
+        <div class="card">
+            <div class="card-body text-center">
+                <i class="fas fa-flask fa-3x text-primary mb-3"></i>
+                <h5>Chemistry</h5>
+                <p class="text-muted">Science Department</p>
+                <p>Course Code: CHEM101</p>
+                <p>Credits: 4</p>
+                <div class="d-grid gap-2">
+                    <button class="btn btn-outline-primary">View Details</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4 mb-4">
+        <div class="card">
+            <div class="card-body text-center">
+                <i class="fas fa-globe fa-3x text-primary mb-3"></i>
+                <h5>Social Studies</h5>
+                <p class="text-muted">Arts Department</p>
+                <p>Course Code: SOC101</p>
+                <p>Credits: 3</p>
+                <div class="d-grid gap-2">
+                    <button class="btn btn-outline-primary">View Details</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4 mb-4">
+        <div class="card">
+            <div class="card-body text-center">
+                <i class="fas fa-language fa-3x text-primary mb-3"></i>
+                <h5>English Literature</h5>
+                <p class="text-muted">Arts Department</p>
+                <p>Course Code: ENG201</p>
+                <p>Credits: 3</p>
+                <div class="d-grid gap-2">
+                    <button class="btn btn-outline-primary">View Details</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4 mb-4">
+        <div class="card">
+            <div class="card-body text-center">
+                <i class="fas fa-laptop-code fa-3x text-primary mb-3"></i>
+                <h5>Computer Science</h5>
+                <p class="text-muted">Science Department</p>
+                <p>Course Code: CS101</p>
+                <p>Credits: 4</p>
+                <div class="d-grid gap-2">
+                    <button class="btn btn-outline-primary">View Details</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<nav aria-label="Page navigation">
+    <ul class="pagination justify-content-center">
+        <li class="page-item disabled">
+            <a class="page-link" href="#" tabindex="-1">Previous</a>
+        </li>
+        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+        <li class="page-item"><a class="page-link" href="#">2</a></li>
+        <li class="page-item"><a class="page-link" href="#">3</a></li>
+        <li class="page-item">
+            <a class="page-link" href="#">Next</a>
+        </li>
+    </ul>
+</nav>
+{% endblock %}
